@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Calculadoras mexicanas gratis: aguinaldo, finiquito, liquidación, ISR, salario neto, préstamos e INFONAVIT. Actualizadas con tablas 2025, sin registro." />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Calculadoras Mexicanas" />
+<link rel="canonical" href="https://aligael1706-glitch.github.io/calculadoras-mexicanas/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Calculadoras Mexicanas — Aguinaldo, Finiquito, ISR e INFONAVIT" />
+<meta property="og:description" content="Calcula gratis tu aguinaldo, salario neto, finiquito, préstamo e INFONAVIT con las tablas oficiales 2025 de México." />
+<meta property="og:url" content="https://aligael1706-glitch.github.io/calculadoras-mexicanas/" />
+<meta property="og:locale" content="es_MX" />
+<!--
+  ============================================================
+  GOOGLE ADSENSE — DÓNDE VA TU CÓDIGO (solo cuando Google te lo dé)
+  1. Crea tu cuenta en google.com/adsense y registra esta página.
+  2. Google te dará un ID de editor como ca-pub-1234567890123456
+     y un fragmento de código de verificación.
+  3. Pega ese fragmento justo ANTES de esta nota, dentro del head,
+     cambiando las X del ID por tu ID real. La dirección del código
+     es: pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
+  4. En cada espacio marcado con la clase ad-slot en el cuerpo de
+     la página, pega dentro el bloque de tu unidad de anuncio.
+  5. Sube también un archivo ads.txt a la raíz del repositorio con
+     una línea como esta (con tu mismo ID, sin el prefijo "ca-"):
+     google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+  ============================================================
+-->
+<link rel="icon" href="data:," />
+<title>Calculadoras Mexicanas — Aguinaldo, Finiquito, ISR e INFONAVIT</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Calculadoras Mexicanas","url":"https://aligael1706-glitch.github.io/calculadoras-mexicanas/","inLanguage":"es-MX","description":"Calculadoras gratuitas de aguinaldo, finiquito, liquidación, ISR, salario neto, préstamos e INFONAVIT para México."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --surface:#ffffff; --surface2:#eef3ef; --ink:#14201a; --muted:#5b6b62; --line:#dde3dd;
+  --green:#006847; --green-dark:#004d35; --green-soft:#e3efe8; --red:#b4232a; --gold:#c08a1a; --gold-soft:#fdf3d7;
+  --radius:18px; --radius-s:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1713; --surface:#17211b; --surface2:#1c2a21; --ink:#eef3ee; --muted:#a7b8ad; --line:#2a3a30; --green:#2fbf8f; --green-dark:#0a2e21; --green-soft:#1d3329; --gold-soft:#332a12; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+.mono{font-family:"IBM Plex Mono",monospace}
+a{color:var(--green)}
+button,input,select{font:inherit;min-height:44px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+/* HERO */
+.hero{background:var(--green-dark);color:#fff;padding:34px 0 30px;position:relative;overflow:hidden}
+.hero::after{content:"$";position:absolute;right:-10px;top:-70px;font-family:"Bricolage Grotesque";font-weight:800;font-size:300px;color:rgba(255,255,255,.06);line-height:1}
+.hero .kicker{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.hero h1{font-size:clamp(38px,7vw,68px);font-weight:800;max-width:720px;margin:16px 0 12px}
+.hero h1 em{font-style:normal;color:#7ee2b8}
+.hero p{max-width:640px;color:#d6e9dd;font-size:17px;margin:0}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;position:relative;z-index:1}
+.hero-stats span{background:#fff;color:#0b2e20;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700}
+.hero-stats span b{color:var(--green)}
+/* NAV */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;max-width:1120px;margin:0 auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{border-color:var(--green);color:var(--green)}
+/* LAYOUT */
+.section{padding:28px 0 6px}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:22px}
+.calc-head{padding:22px 22px 0;display:flex;gap:16px;align-items:flex-start}
+.num{flex:0 0 auto;width:46px;height:46px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:20px}
+.calc-head h2{font-size:26px}
+.calc-head p{color:var(--muted);margin:6px 0 0;font-size:14.5px;max-width:640px}
+.calc-body{display:grid;grid-template-columns:1fr 380px;gap:0;margin-top:18px}
+@media(max-width:820px){.calc-body{grid-template-columns:1fr}}
+.form{padding:0 22px 22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field label small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+.field input,.field select{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:var(--radius-s);background:var(--bg);color:var(--ink)}
+.field input:focus,.field select:focus{outline:2px solid var(--green);outline-offset:1px}
+.field.full{grid-column:1/-1}
+.seg{display:flex;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--radius-s);padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;font-weight:700;cursor:pointer;padding:8px 6px;color:var(--muted)}
+.seg button.on{background:var(--green);color:#fff}
+.result{background:var(--surface2);border-left:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+@media(max-width:820px){.result{border-left:0;border-top:1px solid var(--line)}}
+.result .rlabel{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.result .big{font-family:"Bricolage Grotesque";font-weight:800;font-size:38px;line-height:1.05;margin:6px 0 2px}
+.result .sub{color:var(--muted);font-size:13.5px}
+.rows{margin-top:16px;border-top:1px solid var(--line)}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.rows div span:first-child{color:var(--muted)}
+.rows div span:last-child{font-weight:700;font-family:"IBM Plex Mono",monospace;font-size:13.5px;white-space:nowrap}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;display:flex;margin-top:14px}
+.bar i{display:block;height:100%}
+.note{font-size:12.5px;color:var(--muted);margin-top:14px}
+.btn{margin-top:auto;padding-top:16px}
+.btn button{width:100%;background:var(--ink);color:var(--bg);border:0;border-radius:12px;font-weight:700;cursor:pointer;padding:12px}
+.btn button:active{transform:scale(.99)}
+#pr-tabla{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:12px;min-width:0}
+th{text-align:left;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;padding:7px 6px;border-bottom:1.5px solid var(--line)}
+td{padding:7px 6px;border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace}
+td:first-child{font-family:"Public Sans"}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:700;font-size:14px;min-height:44px;display:flex;align-items:center;color:var(--green)}
+/* INFO SECTIONS */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:14.5px}
+.card ul{margin:8px 0 0;padding-left:18px}
+.card li{margin-bottom:6px}
+.money{background:#0b2e20;color:#eaf5ee;border-radius:var(--radius);padding:26px;border:1px solid #0b2e20}
+.money h2{color:#fff;font-size:28px}
+.money p{color:#bcd8c6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px}
+.step b{display:block;color:#7ee2b8;font-family:"Bricolage Grotesque";font-size:15px;margin-bottom:6px}
+.step p{font-size:13.5px;margin:0;color:#cfe6d7}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px}
+.faq details p{color:var(--muted);font-size:14.5px;padding-bottom:14px;margin:0}
+footer{padding:30px 0 44px;color:var(--muted);font-size:13px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:700;font-size:14px;transition:transform .25s;z-index:50}
+.toast.show{transform:translate(-50%,0)}
+.peak{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.peak span{background:var(--gold-soft);border:1px solid color-mix(in srgb, var(--gold) 35%, transparent);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:13px;font-weight:600}
+/* AD SLOTS — espacios listos para pegar unidades de AdSense */
+.ad-slot{border:1.5px dashed var(--line);border-radius:var(--radius);background:var(--surface);min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:16px;text-align:center;margin:0 0 22px}
+.ad-slot .ad-tag{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ad-slot .ad-hint{font-size:12.5px;color:var(--muted)}
+.ad-slot ins.adsbygoogle{display:block;width:100%}
+/* GUÍAS / ARTÍCULOS */
+.guide{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+.guide h3{font-size:21px;margin-bottom:8px}
+.guide p{color:var(--muted);font-size:14.5px;margin:0 0 10px}
+.guide p strong{color:var(--ink)}
+.guide ol,.guide ul{color:var(--muted);font-size:14.5px;margin:6px 0 10px;padding-left:20px}
+.guide li{margin-bottom:6px}
+.guide .ejemplo{background:var(--surface2);border-radius:var(--radius-s);padding:14px 16px;font-size:14px;color:var(--ink)}
+.guide .ejemplo p{color:var(--ink);margin:0 0 6px}
+.guide .ejemplo p:last-child{margin:0}
+/* CHECKLIST ADSENSE */
+.checklist{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:640px){.checklist{grid-template-columns:1fr}}
+.checklist li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;font-size:13.5px;color:#cfe6d7;display:flex;gap:10px;align-items:flex-start;text-align:left}
+.checklist li .st{flex:0 0 auto;font-weight:800;font-family:"Bricolage Grotesque"}
+.checklist li.done .st{color:#7ee2b8}
+.checklist li.todo .st{color:#f5c86b}
+.checklist li b{color:#fff;display:block;font-size:14px}
+/* LEGAL */
+.legal{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+.legal h2{font-size:24px;margin-bottom:10px}
+.legal h3{font-size:17px;margin:18px 0 6px}
+.legal p,.legal li{color:var(--muted);font-size:14.5px}
+.legal p{margin:0 0 10px}
+.legal ul{margin:6px 0 10px;padding-left:20px}
+.legal li{margin-bottom:5px}
+.legal a{font-weight:600}
+.contact-btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;min-height:44px;margin-top:6px}
+footer .flinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+footer .flinks a{font-weight:700;text-decoration:none}
+/* COOKIE BAR */
+.cookiebar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.18);padding:14px 16px;display:none;gap:12px;align-items:center;max-width:860px;margin:0 auto}
+.cookiebar.show{display:flex}
+.cookiebar p{margin:0;font-size:13.5px;color:var(--muted);flex:1}
+.cookiebar p a{font-weight:700}
+.cookiebar button{flex:0 0 auto;background:var(--green);color:#fff;border:0;border-radius:10px;font-weight:700;padding:10px 18px;cursor:pointer}
+@media(max-width:560px){.cookiebar{flex-direction:column;align-items:stretch}.cookiebar button{width:100%}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">🇲🇽 Gratis · Sin registro · Actualizado 2025</span>
+    <h1>¿Cuánto te toca? <em>Calcúlalo en segundos.</em></h1>
+    <p>Aguinaldo, finiquito, liquidación, salario neto después de ISR e IMSS, préstamos e INFONAVIT. Las cuentas que todo trabajador y empleado en México busca, hechas con las tablas oficiales — sin descargar nada y sin dar tus datos.</p>
+    <div class="hero-stats">
+      <span><b>5</b> calculadoras</span>
+      <span>Tabla ISR <b>2025</b></span>
+      <span>UMA 2025 <b>$113.14</b></span>
+      <span>Salario mínimo <b>$278.80</b>/día</span>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Calculadoras">
+  <div class="nav-inner">
+    <a href="#aguinaldo">🎄 Aguinaldo</a>
+    <a href="#neto">💵 Salario neto e ISR</a>
+    <a href="#finiquito">📄 Finiquito y liquidación</a>
+    <a href="#prestamo">🏦 Préstamo</a>
+    <a href="#infonavit">🏠 INFONAVIT</a>
+    <a href="#guias">📚 Guías</a>
+    <a href="#acerca">👋 Acerca de</a>
+    <a href="#privacidad">🔒 Privacidad</a>
+    <a href="#contacto">✉️ Contacto</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ 1 AGUINALDO ============ -->
+<section class="section" id="aguinaldo">
+  <article class="calc">
+    <div class="calc-head">
+      <div class="num">1</div>
+      <div>
+        <h2>Calculadora de aguinaldo</h2>
+        <p>Por ley (art. 87 LFT) te tocan mínimo <strong>15 días de salario</strong> si trabajaste el año completo, y la parte proporcional si no. Debe pagarse antes del <strong>20 de diciembre</strong>. Los primeros 30 UMA ($3,394.20 en 2025) están exentos de ISR.</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="form">
+        <div class="field"><label for="ag-sueldo">Sueldo mensual bruto ($)</label><input id="ag-sueldo" type="number" inputmode="decimal" min="0" value="12000"></div>
+        <div class="field"><label for="ag-dias">Días trabajados en el año <small>365 = año completo. Si entraste a mitad de año, cuenta tus días.</small></label><input id="ag-dias" type="number" min="1" max="366" value="365"></div>
+        <div class="field full"><label for="ag-extra">Días de aguinaldo que da tu empresa <small>15 es el mínimo legal; algunas empresas dan 20, 30 o más.</small></label>
+          <select id="ag-extra"><option value="15" selected>15 días (mínimo legal)</option><option value="20">20 días</option><option value="30">30 días</option><option value="40">40 días</option></select></div>
+      </div>
+      <div class="result">
+        <span class="rlabel">Tu aguinaldo neto estimado</span>
+        <div class="big" id="ag-neto">$0</div>
+        <div class="sub" id="ag-sub">—</div>
+        <div class="rows">
+          <div><span>Salario diario</span><span id="ag-diario">$0</span></div>
+          <div><span>Aguinaldo bruto</span><span id="ag-bruto">$0</span></div>
+          <div><span>Parte exenta de ISR (30 UMA)</span><span id="ag-exento">$0</span></div>
+          <div><span>ISR estimado sobre el excedente</span><span id="ag-isr">$0</span></div>
+        </div>
+        <div class="btn"><button data-copy="ag">Copiar mi resultado</button></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ESPACIO PUBLICITARIO 1 · Pega aquí tu unidad de anuncio de AdSense -->
+<div class="ad-slot" data-ad="despues-aguinaldo" aria-label="Espacio publicitario">
+  <span class="ad-tag">Publicidad</span>
+  <!-- adsense-unit-1 -->
+</div>
+
+<!-- ============ 2 SALARIO NETO ============ -->
+<section class="section" id="neto">
+  <article class="calc">
+    <div class="calc-head">
+      <div class="num">2</div>
+      <div>
+        <h2>Salario neto, ISR e IMSS</h2>
+        <p>Lo que realmente te depositan. Usa la <strong>tabla mensual de ISR 2025</strong> del SAT, el subsidio para el empleo vigente y las cuotas obreras del IMSS (aprox. 2.375% del salario base de cotización, más cuota adicional si ganas más de 3 UMA).</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="form">
+        <div class="field full"><label for="nt-bruto">Sueldo bruto mensual ($)</label><input id="nt-bruto" type="number" inputmode="decimal" min="0" value="18000"></div>
+        <div class="field full"><label>¿Cómo quieres verlo?</label>
+          <div class="seg" role="group" aria-label="Periodo">
+            <button type="button" class="on" data-per="mensual">Mensual</button>
+            <button type="button" data-per="quincenal">Quincenal</button>
+            <button type="button" data-per="semanal">Semanal</button>
+          </div></div>
+        <div class="field full"><p class="note" style="margin:0">Útil para negociar un sueldo: pide siempre la cifra en bruto y verifica aquí cuánto quedaría en tu bolsillo. Si te ofrecen “por honorarios”, no hay IMSS ni aguinaldo — esta cuenta no aplica igual.</p></div>
+      </div>
+      <div class="result">
+        <span class="rlabel" id="nt-label">Te depositan al mes</span>
+        <div class="big" id="nt-neto">$0</div>
+        <div class="sub" id="nt-sub">—</div>
+        <div class="bar" aria-hidden="true"><i id="nt-bar-neto" style="background:var(--green)"></i><i id="nt-bar-isr" style="background:var(--red)"></i><i id="nt-bar-imss" style="background:var(--gold)"></i></div>
+        <div class="rows">
+          <div><span>Sueldo bruto mensual</span><span id="nt-b">$0</span></div>
+          <div><span>ISR (después de subsidio)</span><span id="nt-isr">$0</span></div>
+          <div><span>IMSS (cuota obrera aprox.)</span><span id="nt-imss">$0</span></div>
+          <div><span>Tasa efectiva total</span><span id="nt-tasa">0%</span></div>
+        </div>
+        <div class="btn"><button data-copy="nt">Copiar mi resultado</button></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 3 FINIQUITO ============ -->
+<section class="section" id="finiquito">
+  <article class="calc">
+    <div class="calc-head">
+      <div class="num">3</div>
+      <div>
+        <h2>Finiquito y liquidación</h2>
+        <p>No es lo mismo. Si <strong>renuncias</strong>, te toca finiquito: días trabajados, aguinaldo y vacaciones proporcionales y prima vacacional. Si te <strong>despiden sin causa</strong>, es liquidación: eso más 3 meses de indemnización, 20 días por año y prima de antigüedad.</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="form">
+        <div class="field full"><label>¿Cómo termina la relación laboral?</label>
+          <div class="seg" role="group" aria-label="Tipo de salida">
+            <button type="button" class="on" data-salida="renuncia">Renuncio (finiquito)</button>
+            <button type="button" data-salida="despido">Me despiden (liquidación)</button>
+          </div></div>
+        <div class="field"><label for="fi-sueldo">Sueldo mensual bruto ($)</label><input id="fi-sueldo" type="number" inputmode="decimal" min="0" value="15000"></div>
+        <div class="field"><label for="fi-anios">Años trabajados <small>Usa decimales: 2.5 = 2 años y medio.</small></label><input id="fi-anios" type="number" min="0" step="0.1" value="3"></div>
+        <div class="field"><label for="fi-dias-anio">Días trabajados del último año <small>Para aguinaldo y vacaciones proporcionales (0–365).</small></label><input id="fi-dias-anio" type="number" min="0" max="365" value="200"></div>
+        <div class="field"><label for="fi-vac-pend">Días de vacaciones no tomadas <small>Del periodo anterior ya cumplido.</small></label><input id="fi-vac-pend" type="number" min="0" max="60" value="0"></div>
+      </div>
+      <div class="result">
+        <span class="rlabel" id="fi-label">Finiquito estimado</span>
+        <div class="big" id="fi-total">$0</div>
+        <div class="sub">Antes de ISR. La prima de antigüedad se topa a 2× salario mínimo ($557.60/día).</div>
+        <div class="rows" id="fi-rows"></div>
+        <p class="note">Vacaciones por ley: 12 días el 1er año, +2 por año hasta 20, luego +2 cada 5 años. Prima vacacional mínima: 25%. Si firmaste renuncia “voluntaria” bajo presión, busca asesoría gratuita en la PROFEDET (800 717 2942) antes de firmar.</p>
+        <div class="btn"><button data-copy="fi">Copiar mi resultado</button></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ESPACIO PUBLICITARIO 2 · Pega aquí tu unidad de anuncio de AdSense -->
+<div class="ad-slot" data-ad="despues-finiquito" aria-label="Espacio publicitario">
+  <span class="ad-tag">Publicidad</span>
+  <!-- adsense-unit-2 -->
+</div>
+
+<!-- ============ 4 PRÉSTAMO ============ -->
+<section class="section" id="prestamo">
+  <article class="calc">
+    <div class="calc-head">
+      <div class="num">4</div>
+      <div>
+        <h2>Calculadora de préstamo</h2>
+        <p>Antes de firmar cualquier crédito — banco, tienda, app o nómina — mira cuánto pagas en total. La diferencia entre una tasa de 20% y una de 60% anual en el mismo préstamo son miles de pesos. Compara siempre el <strong>CAT</strong>.</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="form">
+        <div class="field"><label for="pr-monto">Monto del préstamo ($)</label><input id="pr-monto" type="number" inputmode="decimal" min="0" value="50000"></div>
+        <div class="field"><label for="pr-tasa">Tasa de interés anual (%) <small>Banco ≈ 20–45% · Tienda/app puede pasar de 80%.</small></label><input id="pr-tasa" type="number" min="0" step="0.1" value="36"></div>
+        <div class="field full"><label for="pr-plazo">Plazo</label>
+          <select id="pr-plazo"><option value="6">6 meses</option><option value="12">12 meses</option><option value="24" selected>24 meses</option><option value="36">36 meses</option><option value="48">48 meses</option><option value="60">60 meses</option></select></div>
+        <div class="field full"><details><summary>Ver tabla de amortización</summary><div id="pr-tabla"></div></details></div>
+      </div>
+      <div class="result">
+        <span class="rlabel">Tu pago mensual</span>
+        <div class="big" id="pr-pago">$0</div>
+        <div class="sub" id="pr-sub">—</div>
+        <div class="rows">
+          <div><span>Monto que recibes</span><span id="pr-m">$0</span></div>
+          <div><span>Total de intereses</span><span id="pr-int">$0</span></div>
+          <div><span>Total que pagarás</span><span id="pr-tot">$0</span></div>
+          <div><span>Intereses vs. monto</span><span id="pr-pct">0%</span></div>
+        </div>
+        <p class="note" id="pr-aviso"></p>
+        <div class="btn"><button data-copy="pr">Copiar mi resultado</button></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 5 INFONAVIT ============ -->
+<section class="section" id="infonavit">
+  <article class="calc">
+    <div class="calc-head">
+      <div class="num">5</div>
+      <div>
+        <h2>¿Cuánto me presta INFONAVIT?</h2>
+        <p>Estimación rápida según tu salario y edad. El monto real depende de tu ahorro en la Subcuenta de Vivienda, tu historial y la estabilidad de tus aportaciones — consúltalo exacto en <strong>Mi Cuenta INFONAVIT</strong>. El crédito máximo 2025 ronda $2,830,672.</p>
+      </div>
+    </div>
+    <div class="calc-body">
+      <div class="form">
+        <div class="field"><label for="in-salario">Salario mensual registrado en el IMSS ($)</label><input id="in-salario" type="number" inputmode="decimal" min="0" value="16000"></div>
+        <div class="field"><label for="in-edad">Tu edad</label><input id="in-edad" type="number" min="18" max="64" value="30"></div>
+        <div class="field"><label for="in-ahorro">Ahorro en Subcuenta de Vivienda ($) <small>Si no lo sabes, deja 0: se suma a tu crédito.</small></label><input id="in-ahorro" type="number" inputmode="decimal" min="0" value="45000"></div>
+        <div class="field"><label for="in-plazo">Plazo para pagar (años) <small>Tu edad + plazo no debe pasar de 70 años (75 para mujeres).</small></label>
+          <select id="in-plazo"><option value="10">10 años</option><option value="15">15 años</option><option value="20" selected>20 años</option><option value="25">25 años</option><option value="30">30 años</option></select></div>
+      </div>
+      <div class="result">
+        <span class="rlabel">Crédito estimado + tu ahorro</span>
+        <div class="big" id="in-total">$0</div>
+        <div class="sub" id="in-sub">—</div>
+        <div class="rows">
+          <div><span>Crédito INFONAVIT estimado</span><span id="in-cred">$0</span></div>
+          <div><span>Tu ahorro en subcuenta</span><span id="in-ah">$0</span></div>
+          <div><span>Pago mensual aprox. (con seguros y gastos)</span><span id="in-pago">$0</span></div>
+          <div><span>% de tu salario que sería el pago</span><span id="in-pct">0%</span></div>
+        </div>
+        <p class="note">Regla sana: que el pago no pase del 30% de tu salario. La mensualidad real incluye seguro de daños, de desempleo y gastos de administración, por eso aquí se estima con una tasa efectiva cercana al 10% anual.</p>
+        <div class="btn"><button data-copy="in">Copiar mi resultado</button></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ESPACIO PUBLICITARIO 3 · Pega aquí tu unidad de anuncio de AdSense -->
+<div class="ad-slot" data-ad="despues-infonavit" aria-label="Espacio publicitario">
+  <span class="ad-tag">Publicidad</span>
+  <!-- adsense-unit-3 -->
+</div>
+
+<!-- ============ CALENDARIO / SEO ============ -->
+<section class="section">
+  <div class="grid2">
+    <div class="card">
+      <h3>Cuándo busca México cada cálculo</h3>
+      <p>Si compartes esta página, hazlo en estas fechas: es cuando todo el mundo está googleando el tema.</p>
+      <div class="peak">
+        <span>🎄 Nov–Dic · Aguinaldo</span><span>🔁 Ene · Cambios de trabajo</span>
+        <span>🧾 Ene–Abr · Declaración anual SAT</span><span>💸 May · Reparto de utilidades (PTU)</span>
+        <span>🏠 Todo el año · INFONAVIT</span><span>📉 Todo el año · Finiquito</span>
+      </div>
+      <ul>
+        <li><strong>PTU (utilidades):</strong> se paga a más tardar el 30 de mayo si trabajaste 60+ días el año anterior.</li>
+        <li><strong>Aguinaldo:</strong> mínimo 15 días, antes del 20 de diciembre.</li>
+        <li><strong>Declaración anual:</strong> personas físicas, en abril ante el SAT.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Preguntas rápidas</h3>
+      <ul>
+        <li><strong>¿El aguinaldo paga impuestos?</strong> Solo la parte que pasa de 30 UMA ($3,394.20 en 2025).</li>
+        <li><strong>¿Me pueden pagar menos del mínimo de aguinaldo?</strong> No. 15 días es el piso legal aunque tu contrato diga otra cosa.</li>
+        <li><strong>Renuncié, ¿tengo derecho a algo?</strong> Sí: finiquito con proporcionales. No te toca indemnización de 3 meses.</li>
+        <li><strong>¿Cuánto me quitan de ISR?</strong> Depende del rango: va de 1.92% a 35% sobre el excedente, con subsidio si ganas poco.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUÍAS ============ -->
+<section class="section" id="guias">
+  <h2 style="font-size:28px;margin-bottom:6px">Guías rápidas para entender tu dinero</h2>
+  <p style="color:var(--muted);font-size:15px;margin:0 0 18px;max-width:680px">Las calculadoras te dan el número. Estas guías te explican de dónde sale, paso a paso y con ejemplos, para que puedas revisar tu recibo de nómina o tu finiquito línea por línea.</p>
+
+  <article class="guide">
+    <h3>Cómo se calcula el aguinaldo, paso a paso</h3>
+    <p>El aguinaldo está en el <strong>artículo 87 de la Ley Federal del Trabajo</strong>: mínimo 15 días de salario por año trabajado, pagado antes del 20 de diciembre. Si no cumpliste el año, te toca la parte proporcional. La fórmula siempre es la misma:</p>
+    <ol>
+      <li><strong>Salario diario:</strong> tu sueldo mensual entre 30. Con $12,000 al mes, son $400 diarios.</li>
+      <li><strong>Multiplica por los días de prestación:</strong> $400 × 15 días = $6,000 de aguinaldo bruto por año completo.</li>
+      <li><strong>Si no fue año completo,</strong> divide entre 365 y multiplica por tus días trabajados. Medio año (182 días) serían $2,992.</li>
+      <li><strong>Resta el ISR del excedente:</strong> los primeros 30 UMA ($3,394.20 en 2025) no pagan impuesto. Solo lo que pasa de ahí se suma a tu sueldo del mes para calcular el ISR.</li>
+    </ol>
+    <div class="ejemplo"><p><strong>Ejemplo completo:</strong> sueldo de $12,000, año completo, 15 días de aguinaldo.</p><p>Aguinaldo bruto $6,000 − ISR estimado $449 = <strong>$5,551 netos</strong>. Pruébalo arriba en la calculadora de aguinaldo y cambia los días si tu empresa da 20 o 30.</p></div>
+    <p style="margin-top:10px">Ojo: si tu salario es variable (comisiones, destajo), el aguinaldo se calcula con el promedio de lo que ganaste en el año. Y ningún contrato puede darte menos de 15 días, aunque lo hayas firmado.</p>
+  </article>
+
+  <article class="guide">
+    <h3>Finiquito y liquidación: la diferencia que vale miles de pesos</h3>
+    <p>Son dos pagos distintos y confundirlos es el error más caro al salir de un trabajo. El <strong>finiquito</strong> es lo que ya te ganaste y te deben siempre, renuncies o te despidan: días trabajados del último periodo, aguinaldo proporcional, vacaciones proporcionales y su prima vacacional del 25%.</p>
+    <p>La <strong>liquidación</strong> (indemnización por despido injustificado) es el finiquito <em>más</em> tres conceptos extra que marca la ley:</p>
+    <ul>
+      <li><strong>3 meses de salario</strong> como indemnización constitucional.</li>
+      <li><strong>20 días de salario por cada año</strong> trabajado.</li>
+      <li><strong>Prima de antigüedad:</strong> 12 días por año, con el salario topado a 2 veces el salario mínimo ($557.60 diarios en 2025).</li>
+    </ul>
+    <p>Por eso, si te despiden, <strong>nunca firmes una renuncia “voluntaria”</strong>: al firmarla pierdes la indemnización completa. Si ya te la pusieron enfrente, pide tiempo y pide asesoría gratuita en la PROFEDET (800 717 2942) o en el Centro Federal de Conciliación y Registro Laboral antes de firmar cualquier cosa.</p>
+  </article>
+
+  <article class="guide">
+    <h3>Cómo leer tu recibo de nómina: ISR, IMSS y subsidio</h3>
+    <p>Tu recibo tiene dos grandes bloques: <strong>percepciones</strong> (lo que ganas) y <strong>deducciones</strong> (lo que te quitan). Las dos deducciones que casi todos tienen son estas:</p>
+    <ul>
+      <li><strong>ISR:</strong> el impuesto sobre tu sueldo. Se calcula con la tabla mensual del SAT: entre más ganas, mayor el porcentaje sobre el excedente, de 1.92% hasta 35%. No es un porcentaje fijo sobre todo tu sueldo.</li>
+      <li><strong>IMSS:</strong> tu cuota obrera para salud, invalidez y retiro. Ronda 2.375% de tu salario base de cotización, más una cuota pequeña si ganas más de 3 UMA.</li>
+      <li><strong>Subsidio para el empleo:</strong> si tu ingreso mensual no pasa de $9,081, el gobierno absorbe parte o todo tu ISR (hasta $474.64 en 2025). Por eso a sueldos bajos a veces el ISR sale en ceros.</li>
+    </ul>
+    <p>Otras deducciones comunes: crédito INFONAVIT, FONACOT, pensión alimenticia o préstamo de la empresa. Todas deben venir desglosadas; si una no te cuadra, pide la aclaración a nómina con tu recibo en mano y compara con la calculadora de salario neto de esta página.</p>
+  </article>
+</section>
+
+<!-- ============ CÓMO GANA / ADSENSE ============ -->
+<section class="section" id="ganar">
+  <div class="money">
+    <h2>Esta página ya está lista para Google AdSense</h2>
+    <p>Google aprueba los sitios que cumplen sus políticas: contenido original y útil, navegación clara, política de privacidad publicada y una forma de contacto. Todo eso ya está en esta página. Lo único que falta es tu cuenta, porque el ID de anuncios es personal e intransferible.</p>
+    <div class="steps">
+      <div class="step"><b>Paso 1 · Crea tu cuenta</b><p>Entra a google.com/adsense con tu cuenta de Google, registra la dirección de esta página (tu .github.io) y tus datos tal como están en tu INE.</p></div>
+      <div class="step"><b>Paso 2 · Pega tu código</b><p>AdSense te dará un ID ca-pub-… y un fragmento de código. En el archivo de la página ya hay un comentario al inicio que dice exactamente dónde pegarlo, y 3 espacios marcados “Publicidad” para tus unidades de anuncio.</p></div>
+      <div class="step"><b>Paso 3 · Sube tu ads.txt</b><p>Crea en la raíz del repositorio un archivo llamado ads.txt con la línea que te indique AdSense (google.com, tu ID, DIRECT…). Es gratis y tarda un minuto.</p></div>
+      <div class="step"><b>Paso 4 · Espera la revisión</b><p>Google revisa el sitio (de días a un par de semanas). Sigue compartiendo la página mientras tanto: entre más visitas reales, mejor. Nunca des clic a tus propios anuncios, eso cancela cuentas.</p></div>
+    </div>
+    <ul class="checklist">
+      <li class="done"><span class="st">✓</span><span><b>Contenido original y útil</b>5 calculadoras con explicaciones, guías paso a paso y preguntas frecuentes.</span></li>
+      <li class="done"><span class="st">✓</span><span><b>Política de privacidad</b>Publicada abajo, con el aviso de cookies de Google AdSense que exige Google.</span></li>
+      <li class="done"><span class="st">✓</span><span><b>Páginas Acerca de y Contacto</b>Publicadas abajo: quién hace la página y cómo escribirle.</span></li>
+      <li class="done"><span class="st">✓</span><span><b>Espacios de anuncio listos</b>3 espacios marcados “Publicidad”, separados del contenido, sin anuncios falsos.</span></li>
+      <li class="done"><span class="st">✓</span><span><b>Aviso de cookies</b>Barra informativa al entrar, con enlace a la política de privacidad.</span></li>
+      <li class="done"><span class="st">✓</span><span><b>Navegación clara y móvil</b>Menú fijo con todas las secciones; la página funciona completa en celular.</span></li>
+      <li class="todo"><span class="st">→</span><span><b>Pendiente de ti: tu cuenta AdSense</b>Crear la cuenta, pegar tu ID en el código y subir tu ads.txt (pasos 1 a 3).</span></li>
+      <li class="todo"><span class="st">→</span><span><b>Pendiente de ti: cobrar</b>Al llegar a $100 USD, Google pide verificar tu identidad y tu CLABE bancaria a tu nombre; el pago cae a tu banco.</span></li>
+    </ul>
+    <p style="margin-top:16px;font-size:14px">Expectativa honesta: AdSense no paga por estar aprobado, paga por visitas. Los primeros meses el trabajo es tráfico — compartir en grupos de WhatsApp y Facebook y que Google indexe la página — y diciembre, con el aguinaldo, es el mes fuerte.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq">
+  <h2 style="font-size:26px;margin-bottom:14px">Dudas frecuentes</h2>
+  <details><summary>¿Estos cálculos son oficiales?</summary><p>Son estimaciones hechas con la Ley Federal del Trabajo, la tabla mensual de ISR 2025 del SAT, la UMA 2025 ($113.14) y el salario mínimo general 2025 ($278.80). Tu caso puede variar por prestaciones superiores, bonos, horas extra, créditos INFONAVIT/FONACOT o régimen fiscal. Para una cifra oficial, acude a tu área de nómina, la PROFEDET o un contador.</p></details>
+  <details><summary>¿Por qué mi aguinaldo llegó con descuento?</summary><p>Porque la parte que excede 30 UMA causa ISR. Además, si tienes crédito INFONAVIT o FONACOT, esos descuentos también pueden aplicar sobre el aguinaldo según tu contrato.</p></details>
+  <details><summary>Me despidieron y me piden firmar renuncia, ¿qué hago?</summary><p>No firmes renuncia si fue despido: perderías la indemnización de 3 meses y los 20 días por año. Tienes derecho a tu liquidación y a asesoría gratuita en la PROFEDET o en el Centro de Conciliación Laboral de tu estado.</p></details>
+  <details><summary>¿Cuánto presta INFONAVIT con el salario mínimo?</summary><p>Con un salario cercano al mínimo, el crédito estimado ronda $380,000–$450,000 más tu ahorro en subcuenta, según edad e historial. El monto exacto solo aparece en tu precalificación de Mi Cuenta INFONAVIT.</p></details>
+</section>
+
+<!-- ============ ACERCA DE ============ -->
+<section class="section" id="acerca">
+  <div class="legal">
+    <h2>Acerca de Calculadoras Mexicanas</h2>
+    <p>Calculadoras Mexicanas es un sitio independiente y gratuito que reúne, en una sola página, las cuentas laborales y financieras que más buscan los trabajadores en México: aguinaldo, salario neto con ISR e IMSS, finiquito y liquidación, costo total de un préstamo y monto estimado de crédito INFONAVIT.</p>
+    <p>Cada calculadora está construida con fuentes públicas y oficiales: la <strong>Ley Federal del Trabajo</strong>, la <strong>tabla mensual de ISR 2025</strong> publicada por el SAT, el valor de la <strong>UMA 2025 ($113.14)</strong> del INEGI y el <strong>salario mínimo general 2025 ($278.80)</strong> de la CONASAMI. Junto a cada herramienta explicamos la fórmula y los artículos que la respaldan, para que puedas comprobar el resultado por tu cuenta.</p>
+    <p>El objetivo es simple: que cualquier persona pueda saber cuánto le toca, cuánto le descuentan y cuánto pagará por un crédito, sin registro, sin pagar y sin entregar datos personales. Los resultados son estimaciones educativas y no sustituyen el cálculo oficial de tu empresa, del SAT o del INFONAVIT.</p>
+  </div>
+</section>
+
+<!-- ============ PRIVACIDAD ============ -->
+<section class="section" id="privacidad">
+  <div class="legal">
+    <h2>Política de privacidad</h2>
+    <p><em>Última actualización: 27 de noviembre de 2026.</em></p>
+    <h3>Qué datos recogemos: ninguno en esta página</h3>
+    <p>Las calculadoras funcionan por completo en tu navegador. Las cifras que escribes (sueldos, años trabajados, montos) <strong>no se envían a ningún servidor, no se guardan y no se comparten</strong>: al cerrar o recargar la página desaparecen. No hay registro de usuarios, formularios con datos personales ni bases de datos.</p>
+    <h3>Cookies y publicidad de Google AdSense</h3>
+    <p>Este sitio puede mostrar anuncios servidos por <strong>Google AdSense</strong>. Google y sus socios publicitarios utilizan cookies —incluida la cookie de DoubleClick— para mostrar anuncios basados en tus visitas a este y otros sitios de internet. En concreto:</p>
+    <ul>
+      <li>Los proveedores de terceros, incluido Google, utilizan cookies para publicar anuncios basados en las visitas anteriores de un usuario a este sitio web o a otros sitios web.</li>
+      <li>El uso de cookies publicitarias por parte de Google permite a Google y a sus socios publicar anuncios basados en las visitas de los usuarios a este sitio y/o a otros sitios de Internet.</li>
+      <li>Puedes inhabilitar la publicidad personalizada en la <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Configuración de anuncios de Google</a>, o inhabilitar el uso de cookies de terceros para publicidad personalizada en <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a>.</li>
+      <li>También puedes bloquear o borrar las cookies desde los ajustes de tu navegador en cualquier momento.</li>
+    </ul>
+    <p>Si en el futuro se activa publicidad de redes distintas a Google, esta política se actualizará con el nombre del proveedor y su enlace de inhabilitación antes de mostrar esos anuncios.</p>
+    <h3>Estadísticas de visita</h3>
+    <p>El alojamiento del sitio (GitHub Pages) puede registrar datos técnicos estándar de los servidores, como dirección IP, navegador y páginas visitadas, con fines de seguridad y funcionamiento, conforme a la política de privacidad de GitHub.</p>
+    <h3>Enlaces a sitios externos</h3>
+    <p>Esta página enlaza a sitios oficiales como sat.gob.mx, infonavit.org.mx y gob.mx. No controlamos su contenido ni sus prácticas de privacidad; al salir de esta página aplican las políticas de cada sitio.</p>
+    <h3>Cambios a esta política</h3>
+    <p>Si esta política cambia, la nueva versión se publicará en esta misma sección con su fecha de actualización. Si tienes dudas sobre privacidad, escríbenos desde la sección de <a href="#contacto">Contacto</a>.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACTO Y TÉRMINOS ============ -->
+<section class="section" id="contacto">
+  <div class="grid2">
+    <div class="legal" style="margin:0">
+      <h2>Contacto</h2>
+      <p>¿Encontraste un error en una tabla, una cifra desactualizada o quieres sugerir una calculadora nueva? La forma más rápida de contactarnos es el repositorio público del proyecto, donde también puedes ver el código de la página:</p>
+      <a class="contact-btn" href="https://github.com/aligael1706-glitch/calculadoras-mexicanas" target="_blank" rel="noopener">Escribir en GitHub ↗</a>
+      <p style="margin-top:12px">Al abrir un tema (issue) en el repositorio, describe la calculadora y el dato que no te cuadra. Revisamos los reportes y corregimos las cifras cuando cambian las tablas oficiales.</p>
+    </div>
+    <div class="legal" style="margin:0" id="terminos">
+      <h2>Términos de uso</h2>
+      <ul>
+        <li>El uso de las calculadoras es <strong>gratuito</strong> y no requiere registro.</li>
+        <li>Los resultados son <strong>estimaciones</strong> con fines informativos. No constituyen asesoría legal, fiscal, laboral ni financiera.</li>
+        <li>Las cifras base son las oficiales de 2025 (UMA, salario mínimo y tabla de ISR). Si tu empresa otorga prestaciones superiores a la ley, tu resultado real puede ser mayor.</li>
+        <li>Para trámites y cifras oficiales, acude al SAT, al INFONAVIT, a tu área de nómina o a la PROFEDET.</li>
+        <li>No está permitido presentar los resultados de este sitio como documentos oficiales.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="flinks" aria-label="Enlaces del sitio">
+      <a href="#aguinaldo">Aguinaldo</a><a href="#neto">Salario neto</a><a href="#finiquito">Finiquito</a><a href="#prestamo">Préstamo</a><a href="#infonavit">INFONAVIT</a><a href="#guias">Guías</a><a href="#acerca">Acerca de</a><a href="#privacidad">Privacidad</a><a href="#contacto">Contacto</a><a href="#terminos">Términos</a>
+    </nav>
+    <p><strong>Calculadoras Mexicanas</strong> — Herramientas gratuitas de estimación. No es asesoría legal, fiscal ni financiera. Verifica tu caso en sat.gob.mx, infonavit.org.mx y con la PROFEDET. Cifras base: UMA 2025 $113.14 · Salario mínimo general 2025 $278.80 · Tabla ISR mensual 2025. Este sitio puede mostrar publicidad de Google AdSense; consulta la <a href="#privacidad">política de privacidad y cookies</a>.</p>
+  </div>
+</footer>
+
+<div class="cookiebar" id="cookiebar" role="region" aria-label="Aviso de cookies">
+  <p>Usamos cookies de Google AdSense para mostrar publicidad y medir visitas. Las calculadoras no guardan ninguno de tus datos. <a href="#privacidad">Ver política de privacidad</a>.</p>
+  <button type="button" id="cookie-ok">Entendido</button>
+</div>
+
+<div class="toast" id="toast" role="status">Resultado copiado ✓</div>
+
+<script>
+var MXN = new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN',maximumFractionDigits:0});
+var MXN2 = new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN',minimumFractionDigits:2,maximumFractionDigits:2});
+function $(id){return document.getElementById(id)}
+function num(id){var v=parseFloat($(id).value);return isNaN(v)||v<0?0:v}
+function money(v){return MXN.format(Math.round(v))}
+
+/* --- ISR mensual 2025 --- */
+var TABLA=[[0.01,746.04,0,0.0192],[746.05,6332.05,14.32,0.064],[6332.06,11128.01,371.83,0.1088],[11128.02,12935.82,893.63,0.16],[12935.83,15487.71,1182.88,0.1792],[15487.72,31236.49,1640.18,0.2136],[31236.50,49233.00,5004.12,0.2352],[49233.01,93993.90,9236.89,0.30],[93993.91,125325.20,22665.17,0.32],[125325.21,375975.61,32691.18,0.34],[375975.62,Infinity,117912.32,0.35]];
+function isrMensual(base){
+  if(base<=0) return 0;
+  for(var i=0;i<TABLA.length;i++){var t=TABLA[i]; if(base>=t[0]&&base<=t[1]) return t[2]+(base-t[0])*t[3];}
+  return 0;
+}
+/* Subsidio para el empleo 2024-2025: 13.8% UMA mensual, aplica si ingreso <= $9,081 */
+function subsidio(bruto){
+  if(bruto<=9081) return Math.min(474.64, isrMensual(bruto));
+  return 0;
+}
+function imssObrero(bruto){
+  var sbc=Math.min(bruto, 113.14*25*30.4); /* tope 25 UMA */
+  var cuota=sbc*0.02375;
+  var exc=Math.max(0, sbc - 113.14*3*30.4);
+  cuota+=exc*0.004;
+  return cuota;
+}
+
+/* ===== 1. AGUINALDO ===== */
+var res={};
+function calcAg(){
+  var sueldo=num('ag-sueldo'), dias=Math.min(366,Math.max(1,num('ag-dias'))), diasAg=parseFloat($('ag-extra').value);
+  var diario=sueldo/30, bruto=diario*diasAg*(dias/365);
+  var exento=Math.min(bruto, 113.14*30);
+  /* ISR aprox: el excedente se suma a un mes de sueldo */
+  var isr=Math.max(0, isrMensual(sueldo+Math.max(0,bruto-exento)) - isrMensual(sueldo) - 0);
+  var isrReal=Math.max(0, isr - 0); if(bruto<=exento) isrReal=0; else isrReal=isr;
+  var neto=bruto-isrReal;
+  $('ag-diario').textContent=MXN2.format(diario);
+  $('ag-bruto').textContent=money(bruto);
+  $('ag-exento').textContent=money(exento);
+  $('ag-isr').textContent=money(isrReal);
+  $('ag-neto').textContent=money(neto);
+  $('ag-sub').textContent = dias>=365 ? 'Año completo · '+diasAg+' días de aguinaldo' : 'Parte proporcional por '+dias+' días trabajados · '+diasAg+' días de prestación';
+  res.ag='AGUINALDO\nSueldo mensual: '+money(sueldo)+'\nAguinaldo bruto: '+money(bruto)+'\nISR estimado: '+money(isrReal)+'\nAguinaldo neto: '+money(neto);
+}
+['ag-sueldo','ag-dias','ag-extra'].forEach(function(id){$(id).addEventListener('input',calcAg);$(id).addEventListener('change',calcAg)});
+
+/* ===== 2. SALARIO NETO ===== */
+var periodo='mensual';
+document.querySelectorAll('[data-per]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-per]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');periodo=b.dataset.per;calcNt()})});
+function calcNt(){
+  var bruto=num('nt-bruto');
+  var isr=Math.max(0, isrMensual(bruto)-subsidio(bruto));
+  var imss=bruto>0?imssObrero(bruto):0;
+  var neto=bruto-isr-imss;
+  var factor=periodo==='mensual'?1:periodo==='quincenal'?0.5:12/52;
+  var lbl=periodo==='mensual'?'Te depositan al mes':periodo==='quincenal'?'Te depositan por quincena':'Te depositan por semana';
+  $('nt-label').textContent=lbl;
+  $('nt-neto').textContent=money(neto*factor);
+  $('nt-sub').textContent='De '+money(bruto)+' brutos al mes te quedan '+money(neto)+' netos.';
+  $('nt-b').textContent=money(bruto); $('nt-isr').textContent='− '+money(isr); $('nt-imss').textContent='− '+money(imss);
+  $('nt-tasa').textContent=bruto>0?(((isr+imss)/bruto)*100).toFixed(1)+'%':'0%';
+  $('nt-bar-neto').style.width=(bruto>0?(neto/bruto)*100:0)+'%';
+  $('nt-bar-isr').style.width=(bruto>0?(isr/bruto)*100:0)+'%';
+  $('nt-bar-imss').style.width=(bruto>0?(imss/bruto)*100:0)+'%';
+  res.nt='SALARIO NETO\nBruto mensual: '+money(bruto)+'\nISR: '+money(isr)+'\nIMSS: '+money(imss)+'\nNeto mensual: '+money(neto);
+}
+$('nt-bruto').addEventListener('input',calcNt);
+
+/* ===== 3. FINIQUITO ===== */
+var salida='renuncia';
+document.querySelectorAll('[data-salida]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-salida]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');salida=b.dataset.salida;calcFi()})});
+function diasVac(anios){
+  var completos=Math.floor(anios);
+  if(completos<1) return 12;
+  if(completos<=5) return 10+completos*2; /* 1:12,2:14,3:16,4:18,5:20 */
+  return 20+Math.floor((completos-5)/5)*2+((completos-5)%5>0?0:0)+ (completos>5?2:0) > 32 ? 32 : 20+Math.floor((completos)/5)*2;
+}
+function diasVacaciones(anios){
+  var a=Math.floor(anios);
+  if(a<=0) return 12; if(a===1) return 12; if(a===2) return 14; if(a===3) return 16; if(a===4) return 18; if(a===5) return 20;
+  if(a<=10) return 22; if(a<=15) return 24; if(a<=20) return 26; if(a<=25) return 28; if(a<=30) return 30; return 32;
+}
+function calcFi(){
+  var sueldo=num('fi-sueldo'), anios=num('fi-anios'), diasAnio=Math.min(365,num('fi-dias-anio')), vacPend=num('fi-vac-pend');
+  var diario=sueldo/30;
+  var agProp=diario*15*(diasAnio/365);
+  var vacAnio=diasVacaciones(anios);
+  var vacProp=diario*vacAnio*(diasAnio/365);
+  var vacPendMonto=diario*vacPend;
+  var primaVac=(vacProp+vacPendMonto)*0.25;
+  var rows=[['Aguinaldo proporcional',agProp],['Vacaciones proporcionales ('+vacAnio+' días/año)',vacProp]];
+  if(vacPend>0) rows.push(['Vacaciones no tomadas ('+vacPend+' días)',vacPendMonto]);
+  rows.push(['Prima vacacional (25%)',primaVac]);
+  var total=agProp+vacProp+vacPendMonto+primaVac;
+  if(salida==='despido'){
+    var indem= sueldo*3;
+    var veinte=diario*20*anios;
+    var diarioTopado=Math.min(diario, 278.80*2);
+    var primaAnt=diarioTopado*12*anios;
+    rows.push(['Indemnización: 3 meses de salario',indem]);
+    rows.push(['20 días por año trabajado',veinte]);
+    rows.push(['Prima de antigüedad (12 días/año, topada)',primaAnt]);
+    total+=indem+veinte+primaAnt;
+    $('fi-label').textContent='Liquidación estimada (despido injustificado)';
+  } else {
+    if(anios>=15){
+      var diarioTopado2=Math.min(diario, 278.80*2);
+      var pa=diarioTopado2*12*anios;
+      rows.push(['Prima de antigüedad (15+ años, topada)',pa]); total+=pa;
+    }
+    $('fi-label').textContent='Finiquito estimado (renuncia voluntaria)';
+  }
+  $('fi-total').textContent=money(total);
+  $('fi-rows').innerHTML=rows.map(function(r){return '<div><span>'+r[0]+'</span><span>'+money(r[1])+'</span></div>'}).join('');
+  res.fi=($('fi-label').textContent)+'\n'+rows.map(function(r){return r[0]+': '+money(r[1])}).join('\n')+'\nTOTAL: '+money(total);
+}
+['fi-sueldo','fi-anios','fi-dias-anio','fi-vac-pend'].forEach(function(id){$(id).addEventListener('input',calcFi)});
+
+/* ===== 4. PRÉSTAMO ===== */
+function calcPr(){
+  var monto=num('pr-monto'), tasa=num('pr-tasa')/100, plazo=parseInt($('pr-plazo').value,10);
+  var r=tasa/12, pago;
+  if(r===0) pago=plazo>0?monto/plazo:0; else pago=monto*r/(1-Math.pow(1+r,-plazo));
+  var totalPagado=pago*plazo, intereses=totalPagado-monto;
+  $('pr-pago').textContent=money(pago);
+  $('pr-sub').textContent=plazo+' pagos mensuales de '+money(pago);
+  $('pr-m').textContent=money(monto); $('pr-int').textContent=money(intereses); $('pr-tot').textContent=money(totalPagado);
+  $('pr-pct').textContent=monto>0?((intereses/monto)*100).toFixed(0)+'% extra':'0%';
+  $('pr-aviso').textContent = tasa>=0.6 ? '⚠️ Tasa muy alta: pagarás '+money(intereses)+' de intereses. Compara en CONDUSEF antes de firmar y revisa si hay una opción de nómina o caja de ahorro.' : tasa>=0.35 ? 'Tasa media-alta, típica de tarjeta o crédito personal. Si puedes bajar el plazo, ahorras intereses.' : 'Tasa razonable para crédito personal en México. Aun así, compara el CAT entre al menos 3 opciones.';
+  var saldo=monto, html='<table><thead><tr><th>Mes</th><th>Pago</th><th>Interés</th><th>Capital</th><th>Saldo</th></tr></thead><tbody>';
+  for(var m=1;m<=plazo;m++){var inte=saldo*r;var cap=pago-inte;saldo=Math.max(0,saldo-cap);html+='<tr><td>'+m+'</td><td>'+MXN2.format(pago)+'</td><td>'+MXN2.format(inte)+'</td><td>'+MXN2.format(cap)+'</td><td>'+MXN2.format(saldo)+'</td></tr>';}
+  html+='</tbody></table>';
+  $('pr-tabla').innerHTML=html;
+  res.pr='PRÉSTAMO\nMonto: '+money(monto)+'\nPago mensual: '+money(pago)+'\nTotal de intereses: '+money(intereses)+'\nTotal a pagar: '+money(totalPagado);
+}
+['pr-monto','pr-tasa','pr-plazo'].forEach(function(id){$(id).addEventListener('input',calcPr);$(id).addEventListener('change',calcPr)});
+
+/* ===== 5. INFONAVIT ===== */
+function calcIn(){
+  var sal=num('in-salario'), edad=num('in-edad')||30, ahorro=num('in-ahorro'), plazo=parseInt($('in-plazo').value,10);
+  var factor=38;
+  if(edad>=35) factor=35; if(edad>=40) factor=31; if(edad>=45) factor=27; if(edad>=50) factor=22; if(edad>=55) factor=17; if(edad>=60) factor=12;
+  if(sal<9000) factor=Math.min(factor,42);
+  var credito=Math.min(sal*factor, 2830672);
+  var total=credito+ahorro;
+  var r=0.10/12, n=plazo*12;
+  var pago=credito>0?credito*r/(1-Math.pow(1+r,-n)):0;
+  pago=pago*1.06; /* seguros y gastos aprox */
+  $('in-total').textContent=money(total);
+  $('in-sub').textContent='Con un salario de '+money(sal)+'/mes a los '+edad+' años.';
+  $('in-cred').textContent=money(credito); $('in-ah').textContent=money(ahorro);
+  $('in-pago').textContent=money(pago);
+  $('in-pct').textContent=sal>0?((pago/sal)*100).toFixed(0)+'%':'0%';
+  res['in']='INFONAVIT (estimación)\nCrédito estimado: '+money(credito)+'\nAhorro subcuenta: '+money(ahorro)+'\nTotal para tu vivienda: '+money(total)+'\nPago mensual aprox: '+money(pago);
+}
+['in-salario','in-edad','in-ahorro','in-plazo'].forEach(function(id){$(id).addEventListener('input',calcIn);$(id).addEventListener('change',calcIn)});
+
+/* ===== COPIAR ===== */
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var txt=(res[btn.dataset.copy]||'')+'\n— Calculado en Calculadoras Mexicanas';
+    function done(){$('toast').classList.add('show');setTimeout(function(){$('toast').classList.remove('show')},2200)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(done);}else{done();}
+  });
+});
+
+/* ===== AVISO DE COOKIES (solo se oculta en esta visita, no se guarda nada) ===== */
+window.addEventListener('load',function(){setTimeout(function(){$('cookiebar').classList.add('show')},1200)});
+$('cookie-ok').addEventListener('click',function(){$('cookiebar').classList.remove('show')});
+
+/* init */
+calcAg(); calcNt(); calcFi(); calcPr(); calcIn();
+</script>
+</body>
+</html>
